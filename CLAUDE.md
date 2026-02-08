@@ -1,8 +1,12 @@
 # Little Automations
 
 ## Stack
-- Laravel 12 + Livewire Volt + Flux UI
+- Laravel 12 + Livewire Volt + Flux UI Pro
 - Tailwind CSS v4
+- Pest 4 (testing)
+- Larastan (static analysis)
+- Spatie packages (activitylog, data, medialibrary, model-states, permission, tags)
+- Laravel Fortify (auth), Pennant (feature flags), Octane, Vapor (deployment)
 - SQLite (dev), MySQL (prod)
 - PHP 8.2+
 
@@ -451,12 +455,11 @@ $delete = fn(Product $product) => $product->delete();
 - You must run `vendor/bin/pint --dirty` before finalizing changes to ensure your code matches the project's expected style.
 - Do not run `vendor/bin/pint --test`, simply run `vendor/bin/pint` to fix any formatting issues.
 
-=== phpunit/core rules ===
+=== pest/core rules ===
 
-## PHPUnit
+## Pest PHP
 
-- This application uses PHPUnit for testing. All tests must be written as PHPUnit classes. Use `php artisan make:test --phpunit {name}` to create a new test.
-- If you see a test using "Pest", convert it to PHPUnit.
+- This application uses Pest PHP for testing. Use `php artisan make:test {name} --pest` to create a new test.
 - Every time a test has been updated, run that singular test.
 - When the tests relating to your feature are passing, ask the user if they would like to also run the entire test suite to make sure everything is still passing.
 - Tests should test all of the happy paths, failure paths, and weird paths.
@@ -466,7 +469,7 @@ $delete = fn(Product $product) => $product->delete();
 - Run the minimal number of tests, using an appropriate filter, before finalizing.
 - To run all tests: `php artisan test --compact`.
 - To run all tests in a file: `php artisan test --compact tests/Feature/ExampleTest.php`.
-- To filter on a particular test name: `php artisan test --compact --filter=testName` (recommended after making a change to a related file).
+- To filter on a particular test name: `php artisan test --compact --filter=test_name` (recommended after making a change to a related file).
 
 === tailwindcss/core rules ===
 

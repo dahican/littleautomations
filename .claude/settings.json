@@ -4,11 +4,15 @@
       "Bash(php artisan *)",
       "Bash(composer *)",
       "Bash(npm *)",
+      "Bash(npx *)",
       "Bash(git status*)",
       "Bash(git diff*)",
       "Bash(git log*)",
       "Bash(git branch*)",
-      "Bash(git show*)"
+      "Bash(git show*)",
+      "Bash(vendor/bin/pint*)",
+      "Bash(vendor/bin/phpstan*)",
+      "Bash(vendor/bin/pest*)"
     ]
   }
 }
